@@ -1,6 +1,7 @@
-A class is a blueprinnt for creating an object.
-An object is derived from a class. 
-All classes are subclasses of Object,
-meaning, the Student class is a subclass of Object.
-A Student object is initialized by the user to have
-a name, age, and major. 
+Both classes and objects in OOP go hand in hand and are related but not the same. Class is defined as a template, blueprints, or specifications of what an item supposed to possess and what it supposed to do. The class defines what items will be in a particular program. For instance, if a developer needs to define a Student class, they will specify what features every student has like name, age, and major among other things. They may also incorporate some actions like print out students' information.
+
+On the other hand, an object refers to instances created through a class. In this case, if the class is the template, then object is the actual item that will be created based on the template provided by the class. In the same student class mentioned earlier, student1 can be an object with name John, age 20, and major Computer Science, while student2 will have another name, age, and major.
+
+OOP's classes and objects are two aspects which complement each other and have something in common yet differ at some points. Class is a term which means template, blueprint or specifications of what the item is supposed to have and what it is supposed to do. The class describes what items will be included in the particular program. For example, if there is a need to describe a class of students, developers will provide description of all characteristics possessed by the particular student like name, age and major and also can include some actions like printing out information about students.
+
+However, object is an instance which is created on the basis of class. If class is considered to be the template, object is the particular item that is created from the template of the class. For example, if we consider the above mentioned Student class, then student1 will be the object of this class which will have the name John, age of 20 years old and major Computer Science while the student2 will have another name, age and major.
